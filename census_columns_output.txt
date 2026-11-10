@@ -1,0 +1,223 @@
+
+============================================================
+AGE
+============================================================
+
+London columns:
+  2021 super output area - lower layer
+  Total
+  Aged 4 years and under
+  Aged 5 to 9 years
+  Aged 10 to 14 years
+  Aged 15 to 19 years
+  Aged 20 to 24 years
+  Aged 25 to 29 years
+  Aged 30 to 34 years
+  Aged 35 to 39 years
+  Aged 40 to 44 years
+  Aged 45 to 49 years
+  Aged 50 to 54 years
+  Aged 55 to 59 years
+  Aged 60 to 64 years
+  Aged 65 to 69 years
+  Aged 70 to 74 years
+  Aged 75 to 79 years
+  Aged 80 to 84 years
+  Aged 85 years and over
+  LSOA_Code
+
+Merton first 12 rows:
+  Row 1: []
+  Row 2: ['TS007A - Age by five-year age bands']
+  Row 3: ['ONS Crown Copyright Reserved [from Nomis on 16 August 2025]']
+  Row 4: ['Date       :', '2021']
+  Row 5: []
+  Row 6: ['2021 super output area - lower layer', 'Total', 'Aged 4 years and under', 'Aged 5 to 9 years', 'Aged 10 to 14 years', 'Aged 15 to 19 years', 'Aged 20 to 24 years', 'Aged 25 to 29 years', 'Aged 30 to 34 years', 'Aged 35 to 39 years', 'Aged 40 to 44 years', 'Aged 45 to 49 years', 'Aged 50 to 54 years', 'Aged 55 to 59 years', 'Aged 60 to 64 years', 'Aged 65 to 69 years', 'Aged 70 to 74 years', 'Aged 75 to 79 years', 'Aged 80 to 84 years', 'Aged 85 years and over']
+  Row 7: []
+  Row 8: ['E01003472 : Merton 001A', '1353', '148', '126', '87', '48', '38', '50', '97', '130', '151', '109', '104', '57', '53', '41', '43', '37', '18', '16']
+  Row 9: ['E01003473 : Merton 001B', '1471', '108', '82', '86', '64', '89', '128', '150', '126', '117', '112', '100', '79', '52', '50', '53', '41', '19', '15']
+  Row 10: ['E01003474 : Merton 001C', '1357', '65', '85', '119', '104', '51', '60', '48', '86', '94', '123', '125', '98', '118', '72', '40', '32', '24', '13']
+  Row 11: ['E01003478 : Merton 001E', '1910', '191', '187', '104', '70', '85', '122', '195', '216', '204', '130', '109', '90', '55', '51', '43', '30', '13', '15']
+  Row 12: ['E01034578 : Merton 001F', '1088', '95', '62', '72', '47', '80', '101', '99', '91', '70', '77', '66', '53', '51', '39', '34', '27', '10', '14']
+
+============================================================
+EDUCATION
+============================================================
+Education 2021.csv: excluded 5 non-LSOA rows
+
+London columns:
+  2021 super output area - lower layer
+  Total: All usual residents aged 16 years and over
+  No qualifications
+  Level 1 and entry level qualifications
+  Level 2 qualifications
+  Apprenticeship
+  Level 3 qualifications
+  Level 4 qualifications or above
+  Other qualifications
+  LSOA_Code
+
+Merton first 12 rows:
+  Row 1: []
+  Row 2: ['TS067 - Highest level of qualification']
+  Row 3: ['ONS Crown Copyright Reserved [from Nomis on 16 August 2025]']
+  Row 4: ['Population :', 'All usual residents aged 16 years and over']
+  Row 5: ['Units      :', 'Persons']
+  Row 6: ['Date       :', '2021']
+  Row 7: []
+  Row 8: ['2021 super output area - lower layer', 'Total: All usual residents aged 16 years and over', 'No qualifications', 'Level 1 and entry level qualifications', 'Level 2 qualifications', 'Apprenticeship', 'Level 3 qualifications', 'Level 4 qualifications or above', 'Other qualifications']
+  Row 9: []
+  Row 10: ['E01003472 : Merton 001A', '978', '52', '22', '62', '5', '71', '752', '14']
+  Row 11: ['E01003473 : Merton 001B', '1178', '70', '44', '92', '21', '131', '794', '26']
+  Row 12: ['E01003474 : Merton 001C', '1060', '41', '28', '93', '12', '111', '767', '8']
+
+============================================================
+ETHNICITY
+============================================================
+Ethnic Group 2021.csv: excluded 5 non-LSOA rows
+
+London columns:
+  2021 super output area - lower layer
+  Total: All usual residents
+  Asian, Asian British or Asian Welsh
+  Asian, Asian British or Asian Welsh: Bangladeshi
+  Asian, Asian British or Asian Welsh: Chinese
+  Asian, Asian British or Asian Welsh: Indian
+  Asian, Asian British or Asian Welsh: Pakistani
+  Asian, Asian British or Asian Welsh: Other Asian
+  Black, Black British, Black Welsh, Caribbean or African
+  Black, Black British, Black Welsh, Caribbean or African: African
+  Black, Black British, Black Welsh, Caribbean or African: Caribbean
+  Black, Black British, Black Welsh, Caribbean or African: Other Black
+  Mixed or Multiple ethnic groups
+  Mixed or Multiple ethnic groups: White and Asian
+  Mixed or Multiple ethnic groups: White and Black African
+  Mixed or Multiple ethnic groups: White and Black Caribbean
+  Mixed or Multiple ethnic groups: Other Mixed or Multiple ethnic groups
+  White
+  White: English, Welsh, Scottish, Northern Irish or British
+  White: Irish
+  White: Gypsy or Irish Traveller
+  White: Roma
+  White: Other White
+  Other ethnic group
+  Other ethnic group: Arab
+  Other ethnic group: Any other ethnic group
+  LSOA_Code
+
+Merton first 12 rows:
+  Row 1: []
+  Row 2: ['TS021 - Ethnic group']
+  Row 3: ['ONS Crown Copyright Reserved [from Nomis on 16 August 2025]']
+  Row 4: ['Population :', 'All usual residents']
+  Row 5: ['Units      :', 'Persons']
+  Row 6: ['Date       :', '2021']
+  Row 7: []
+  Row 8: ['2021 super output area - lower layer', 'Total: All usual residents', 'Asian, Asian British or Asian Welsh', 'Black, Black British, Black Welsh, Caribbean or African', 'Mixed or Multiple ethnic groups', 'White', 'Other ethnic group']
+  Row 9: []
+  Row 10: ['E01003472 : Merton 001A', '1354', '118', '15', '79', '1122', '20']
+  Row 11: ['E01003473 : Merton 001B', '1470', '172', '31', '66', '1143', '58']
+  Row 12: ['E01003474 : Merton 001C', '1353', '112', '5', '64', '1118', '54']
+
+============================================================
+OCCUPATION
+============================================================
+Occupation 2021.csv: excluded 5 non-LSOA rows
+
+London columns:
+  2021 super output area - lower layer
+  Total: All usual residents aged 16 years and over in employment the week before the census
+  1. Managers, directors and senior officials
+  2. Professional occupations
+  3. Associate professional and technical occupations
+  4. Administrative and secretarial occupations
+  5. Skilled trades occupations
+  6. Caring, leisure and other service occupations
+  7. Sales and customer service occupations
+  8. Process, plant and machine operatives
+  9. Elementary occupations
+  LSOA_Code
+
+Merton first 12 rows:
+  Row 1: []
+  Row 2: ['TS063 - Occupation']
+  Row 3: ['ONS Crown Copyright Reserved [from Nomis on 16 August 2025]']
+  Row 4: ['Population :', 'All usual residents aged 16 years and over in employment the week before the census']
+  Row 5: ['Units      :', 'Persons']
+  Row 6: ['Date       :', '2021']
+  Row 7: []
+  Row 8: ['2021 super output area - lower layer', 'Total: All usual residents aged 16 years and over in employment the week before the census', '1. Managers, directors and senior officials', '2. Professional occupations', '3. Associate professional and technical occupations', '4. Administrative and secretarial occupations', '5. Skilled trades occupations', '6. Caring, leisure and other service occupations', '7. Sales and customer service occupations', '8. Process, plant and machine operatives', '9. Elementary occupations']
+  Row 9: []
+  Row 10: ['E01003472 : Merton 001A', '689', '188', '270', '117', '43', '17', '23', '15', '7', '9']
+  Row 11: ['E01003473 : Merton 001B', '836', '197', '295', '150', '49', '23', '55', '23', '22', '22']
+  Row 12: ['E01003474 : Merton 001C', '656', '226', '221', '106', '32', '13', '23', '11', '7', '17']
+
+============================================================
+PROPERTY
+============================================================
+Property Type.csv: excluded 5 non-LSOA rows
+
+London columns:
+  2021 super output area - lower layer
+  Total
+  Detached
+  Semi-detached
+  Terraced
+  In a purpose-built block of flats or tenement
+  Part of a converted or shared house, including bedsits
+  Part of another converted building, for example, former school, church or warehouse
+  In a commercial building, for example, in an office building, hotel or over a shop
+  A caravan or other mobile or temporary structure
+  LSOA_Code
+
+Merton first 12 rows:
+  Row 1: []
+  Row 2: ['TS044 - Accommodation type']
+  Row 3: ['ONS Crown Copyright Reserved [from Nomis on 16 August 2025]']
+  Row 4: ['Population :', 'All households']
+  Row 5: ['Units      :', 'Households']
+  Row 6: ['Date       :', '2021']
+  Row 7: []
+  Row 8: ['2021 super output area - lower layer', 'Total', 'Detached', 'Semi-detached', 'Terraced', 'In a purpose-built block of flats or tenement', 'Part of a converted or shared house, including bedsits', 'Part of another converted building, for example, former school, church or warehouse', 'In a commercial building, for example, in an office building, hotel or over a shop', 'A caravan or other mobile or temporary structure']
+  Row 9: []
+  Row 10: ['E01003472 : Merton 001A', '475', '1', '24', '421', '9', '15', '4', '1', '0']
+  Row 11: ['E01003473 : Merton 001B', '560', '12', '60', '270', '88', '97', '8', '25', '0']
+  Row 12: ['E01003474 : Merton 001C', '467', '156', '192', '21', '23', '68', '4', '3', '0']
+
+============================================================
+TENURE
+============================================================
+Tenure 2021.csv: excluded 5 non-LSOA rows
+
+London columns:
+  2021 super output area - lower layer
+  Total: All households
+  Owned
+  Owned: Owns outright
+  Owned: Owns with a mortgage or loan
+  Shared ownership
+  Shared ownership: Shared ownership
+  Social rented
+  Social rented: Rents from council or Local Authority
+  Social rented: Other social rented
+  Private rented
+  Private rented: Private landlord or letting agency
+  Private rented: Other private rented
+  Lives rent free
+  Owns with a mortgage or loan or shared ownership
+  Private rented or lives rent free
+  LSOA_Code
+
+Merton first 12 rows:
+  Row 1: []
+  Row 2: ['TS054 - Tenure']
+  Row 3: ['ONS Crown Copyright Reserved [from Nomis on 16 August 2025]']
+  Row 4: ['Population :', 'All households']
+  Row 5: ['Units      :', 'Households']
+  Row 6: ['Date       :', '2021']
+  Row 7: []
+  Row 8: ['2021 super output area - lower layer', 'Total: All households', 'Owned', 'Shared ownership', 'Social rented', 'Private rented', 'Lives rent free', 'Owns with a mortgage or loan or shared ownership', 'Private rented or lives rent free']
+  Row 9: []
+  Row 10: ['E01003472 : Merton 001A', '472', '394', '0', '7', '71', '0', '238', '71']
+  Row 11: ['E01003473 : Merton 001B', '564', '341', '0', '5', '218', '0', '179', '218']
+  Row 12: ['E01003474 : Merton 001C', '470', '367', '0', '12', '91', '0', '172', '91']
