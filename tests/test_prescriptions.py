@@ -180,3 +180,63 @@ def test_postcode_termination_dates():
         False,
         False,
     ]
+
+
+def test_annual_prescribing_aggregation():
+    """Check annual prescribing totals and practice counts."""
+    records = pd.DataFrame(
+        {
+            "month": [
+                "202404",
+                "202405",
+                "202404",
+                "202405",
+            ],
+            "PRACTICE_CODE": [
+                "A12345",
+                "A12345",
+                "B67890",
+                "C11111",
+            ],
+            "lsoa21": [
+                "E01000001",
+                "E01000001",
+                "E01000001",
+                "E01000002",
+            ],
+            "total_items": [100, 150, 50, 75],
+        }
+    )
+
+    summary = (
+        records.groupby("lsoa21", as_index=False)
+        .agg(
+            prescription_items_12m=("total_items", "sum"),
+            practices_12m=("PRACTICE_CODE", "nunique"),
+            reporting_months=("month", "nunique"),
+        )
+        .sort_values("lsoa21")
+        .reset_index(drop=True)
+    )
+
+    assert summary["lsoa21"].tolist() == [
+        "E01000001",
+        "E01000002",
+    ]
+
+    assert summary["prescription_items_12m"].tolist() == [
+        300,
+        75,
+    ]
+
+    assert summary["practices_12m"].tolist() == [
+        2,
+        1,
+    ]
+
+    assert summary["reporting_months"].tolist() == [
+        2,
+        1,
+    ]
+
+    assert summary["prescription_items_12m"].sum() == 375
