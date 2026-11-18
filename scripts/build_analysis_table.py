@@ -14,6 +14,7 @@ INPUTS = {
     "deprivation": "deprivation_2019.csv",
     "greenspace_coverage": "greenspace_coverage_2021_lsoa.csv",
     "greenspace_accessibility": "greenspace_accessibility_2021_lsoa.csv",
+    "park_buffers": "park_buffers_2021_lsoa.csv",
 }
 
 
