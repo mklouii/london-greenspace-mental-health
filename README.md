@@ -86,6 +86,25 @@ conclusion about park features.
 These findings do not establish that parks have no mental-health
 benefit.
 
+### Model comparison
+
+![Held-out MAE for baseline models using 5 km and 10 km geographic blocks](outputs/results/model_comparison.png)
+
+### Predictive reliance
+
+![Held-out permutation importance for the Random Forest with park buffer features](outputs/results/permutation_importance.png)
+
+Permutation importance measures predictive reliance, not causal effects.
+The joint park group overlaps the individual park features; rows are
+not additive.
+
+### Geographic validation
+
+![Five validation folds formed from 5 km geographic blocks](outputs/eda/spatial_folds_5km.png)
+
+Neighbourhoods within each block remain together. Training and test
+blocks can still be adjacent. Grey areas have no observed target.
+
 ## Improvements over the original analysis
 
 - Reconciled the outcome year: the original dataset used 2022 SAMHI

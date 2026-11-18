@@ -15,3 +15,21 @@ __pycache__/
 .env
 *.egg-info/
 /data/raw/prescriptions/ONSPD_MAY_2025/
+
+# Generated outputs; retain selected presentation artifacts.
+outputs/*
+!outputs/results/
+!outputs/eda/
+
+outputs/results/*
+!outputs/results/model_performance.csv
+!outputs/results/greenspace_change_summary.csv
+!outputs/results/permutation_importance.csv
+!outputs/results/model_comparison.png
+!outputs/results/permutation_importance.png
+
+outputs/eda/*
+!outputs/eda/sample_coverage_by_borough.csv
+!outputs/eda/sample_inclusion_comparison.csv
+!outputs/eda/spatial_folds_5km.png
+!outputs/eda/spatial_folds_10km.png

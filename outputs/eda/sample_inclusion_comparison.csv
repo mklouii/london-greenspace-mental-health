@@ -1,0 +1,22 @@
+,,Missing target,Observed target
+population_density_per_km2,count,335.0,4653.0
+population_density_per_km2,median,13221.956966038691,8832.357528723449
+population_density_per_km2,mean,16559.052568312665,9961.796764785255
+public_park_pct,count,335.0,4653.0
+public_park_pct,median,0.0,0.0
+public_park_pct,mean,5.1574939114924705,5.032213061342606
+nearest_public_park_access_m,count,335.0,4653.0
+nearest_public_park_access_m,median,223.62371863083158,284.861863598288
+nearest_public_park_access_m,mean,275.11855038432515,338.71184551646024
+higher_education_share,count,335.0,4653.0
+higher_education_share,median,0.5452361889511609,0.44125874125874126
+higher_education_share,mean,0.5452685713821378,0.4619816747412614
+rented_household_share,count,335.0,4653.0
+rented_household_share,median,0.6882882882882883,0.5244215938303342
+rented_household_share,mean,0.6641556211774914,0.5058559646960622
+age_15_29_share,count,335.0,4653.0
+age_15_29_share,median,0.24955542382928275,0.19595709570957096
+age_15_29_share,mean,0.27624032875223964,0.20587271471868604
+age_65_plus_share,count,335.0,4653.0
+age_65_plus_share,median,0.05286624203821656,0.1145952109464082
+age_65_plus_share,mean,0.06002608625850922,0.12562831659161716
