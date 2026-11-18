@@ -15,7 +15,8 @@ from sklearn.metrics import (
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 DATA_DIR = PROJECT_ROOT / "data" / "processed"
 MODEL_DIR = PROJECT_ROOT / "outputs" / "models"
-OUTPUT_DIR = MODEL_DIR / "diagnostics"
+RUN_DIR = MODEL_DIR / "5km" / "buffer_comparison"
+OUTPUT_DIR = RUN_DIR / "diagnostics"
 
 TARGET = "SAMHI_2021"
 EXTREME_CODE = "E01004732"
@@ -28,7 +29,7 @@ MODELS = {
 
 def main() -> None:
     predictions = pd.read_csv(
-        MODEL_DIR / "baseline_oof_predictions.csv"
+        RUN_DIR / "baseline_oof_predictions.csv"
     )
 
     boundaries = gpd.read_file(

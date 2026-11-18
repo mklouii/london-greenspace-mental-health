@@ -11,19 +11,24 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 DATA_DIR = PROJECT_ROOT / "data" / "processed"
 MODEL_DIR = PROJECT_ROOT / "outputs" / "models"
 
-# The original full-sample 5 km run was saved directly in MODEL_DIR.
 RUNS = {
-    "5km_all": MODEL_DIR,
-    "10km_all": MODEL_DIR / "10km",
-    "5km_without_westminster": MODEL_DIR / "5km" / "without_westminster",
-    "10km_without_westminster": MODEL_DIR / "10km" / "without_westminster",
+    "5km_all": MODEL_DIR / "5km" / "buffer_comparison",
+    "10km_all": MODEL_DIR / "10km" / "buffer_comparison",
+    "5km_without_westminster": (
+        MODEL_DIR / "5km" / "buffer_comparison" / "without_westminster"
+    ),
+    "10km_without_westminster": (
+        MODEL_DIR / "10km" / "buffer_comparison" / "without_westminster"
+    ),
 }
 
 MODELS = [
     "ridge_controls",
     "ridge_greenspace",
+    "ridge_buffers",
     "forest_controls",
     "forest_greenspace",
+    "forest_buffers",
 ]
 
 
