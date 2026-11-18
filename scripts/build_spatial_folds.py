@@ -180,6 +180,9 @@ def main() -> None:
     )
 
     ax.legend(handles=handles, loc="lower left", frameon=False)
+    
+    figure_path.parent.mkdir(parents=True, exist_ok=True)
+
     fig.savefig(
         figure_path,
         dpi=180,

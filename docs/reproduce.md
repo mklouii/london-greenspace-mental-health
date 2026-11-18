@@ -6,12 +6,27 @@ Raw datasets are not bundled. Their sources, dates and geographic
 limitations are recorded in docs/data-provenance.md.
 
 The commands below regenerate derived files and overwrite outputs
-at the same paths. A clean rebuild has not yet been independently
-verified.
+at the same paths. A clean core rebuild was verified in a temporary directory using
+the existing raw inputs and installed environment. Both 5 km and
+10 km fold assignments and pooled model metrics reproduced within
+the verification script's tolerance.
+
+This check does not verify a fresh dependency installation or
+regenerate every diagnostic and sensitivity output.
 
 ## Environment
 
 Use Python 3.11 or 3.12.
+
+## Clean core rebuild verification
+
+Run from the project root:
+
+    python scripts/verify_core_rebuild.py
+
+This rebuilds the core data pipeline and full-sample model comparisons
+in a temporary directory, then compares fold assignments and pooled
+metrics against the saved results. Existing outputs are preserved.
 
 ```bash
 python -m pip install -e '.[dev]'
